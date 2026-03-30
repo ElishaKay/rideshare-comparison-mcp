@@ -10,6 +10,10 @@ Compare Uber and Lyft prices for any route using Claude Desktop.
 pip install rideshare-comparison-mcp
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/marceausolutions-rideshare-comparison-mcp).
+
 ## Usage with Claude Desktop
 
 Add to your `claude_desktop_config.json`:
